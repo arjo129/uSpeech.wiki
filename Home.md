@@ -1,1 +1,1 @@
-Welcome to the uSpeech wiki!
+Welcome to the uSpeech wiki! Currently µSpeech has 2 versions. One in the experimental branch and another in the master branch. The one in the experimental branch is implementing a more reliable method of phoneme identification through the use of a fourrier transform in conjunction with the older algorithm. This wiki is going to be dedicated to the newer version.

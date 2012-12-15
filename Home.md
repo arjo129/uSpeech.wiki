@@ -1,6 +1,6 @@
 This wiki will contain information about µSpeech 2.0. The wiki will replicate the PDF documentation in the downloads.
 ### Setup
-* Installation
+* [Installation](https://github.com/arjo129/uSpeech/wiki/Installation)
 * Hardware
 * Porting
 
@@ -11,3 +11,4 @@ This wiki will contain information about µSpeech 2.0. The wiki will replicate t
 
 ### Reference
 * The signal class
+* Source code hacking

@@ -1,0 +1,1 @@
+All arduino compatible boards work. The core requirements for processors is that there is more than 300 bytes of ram. If you do not have an arduino compatible board there needs to be a lib-c and you need to replicate the analogRead function somewhere. 

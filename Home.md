@@ -10,6 +10,6 @@ This wiki will contain information about µSpeech 2.0. The wiki will replicate t
 * Using conditional vocabulary to narrow down the chance of errors
 
 ### Reference
-* The signal class
+* [The signal class](https://github.com/arjo129/uSpeech/wiki/API-reference)
 * Source code hacking
 * Things you can or cannot do

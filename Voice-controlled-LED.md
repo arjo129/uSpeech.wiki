@@ -1,5 +1,5 @@
 ## Introduction
-In this tutorial we are going to build a simple voice controlled energy that turns on and off when you say "on" and "osh" (yes it is osh not off).
+In this tutorial we are going to build a simple voice controlled energy that turns on and off when you say "on" and "osh" (yes it is osh not off). The tutorial assumes you know the arduino language.
 ## The hardware
 This tutorial was done on an arduino UNO. Stick an LED into pin 13 and ground the negative lead. Any microphone with pre-amp plugged in should work just fine.
 ## The software
@@ -10,7 +10,6 @@ The code can be found in the `examples` folder. A full listing is given here.
 #include <uspeech.h>
 #define led 13
 signal voice(A0);
-String collvoice;
 char prev;
 boolean newline=false;
 int sum = 0;
@@ -46,4 +45,12 @@ void loop(){
 ```
 #include <uspeech.h>
 ```
-This line imports the µSpeech library into your arduino sketch.
+This line imports the µSpeech library into your arduino sketch. 
+```
+signal voice(A0);
+```
+This line creates a new µspeech signal object. The signal object is where all of µspeech's logic resides.
+```
+voice.calibrate();
+```
+This line calibrates the voice object so as to remove noise and interference from the system.

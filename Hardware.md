@@ -1,0 +1,1 @@
+Most microphones with pre-amps should work as long as the hardware is plugged into the analog ports of your microcontroller. If you are looking for a reference schematic I advice you to take a look at [this](http://electronics.stackexchange.com/questions/36795/using-a-microphone-with-an-arduino) stack exchange question. It shows all the necessary components. 

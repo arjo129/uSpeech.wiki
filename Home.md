@@ -1,7 +1,7 @@
 This wiki will contain information about µSpeech 2.0. The wiki will replicate the PDF documentation in the downloads.
 ### Setup
 * [Installation](https://github.com/arjo129/uSpeech/wiki/Installation)
-* Hardware
+* [Hardware](https://github.com/arjo129/uSpeech/wiki/Hardware)
 * Porting
 
 ### Tutorials

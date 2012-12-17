@@ -12,3 +12,4 @@ This wiki will contain information about µSpeech 2.0. The wiki will replicate t
 ### Reference
 * The signal class
 * Source code hacking
+* Things you can or cannot do

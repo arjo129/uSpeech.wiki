@@ -54,3 +54,8 @@ This line creates a new µspeech signal object. The signal object is where all o
 voice.calibrate();
 ```
 This line calibrates the voice object so as to remove noise and interference from the system.
+```
+char p = voice.getPhoneme();
+```
+This returns the closest phoneme guess to the real phoneme, if it is too quiet the system will return `' '` and `'m'` if there was an error.
+The rest of the code goes on to tell if there was the "sh" sound in the word, if there was its time to turn off the LED, if there wasn't it means the person said "on". 

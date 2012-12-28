@@ -17,7 +17,7 @@ char signal::getPhoneme();
 ```
 This returns the closest phoneme guess to the real phoneme, if it is too quiet the system will return `' '` and `'m'` if there was an error. [Read more](https://github.com/arjo129/uSpeech/wiki/Phoneme-codes)
 
-### General Utility classes
+### General Utility methods
 
 ```
 int signal::snr(int power);
@@ -38,3 +38,9 @@ Returns total power, average power can be derived by simply dividing the result 
 int signal::maxPower()
 ```
 The maximum power detected by the microphone.
+
+### Properties
+```
+signal.arr[]
+```
+Contains the raw microphone output.

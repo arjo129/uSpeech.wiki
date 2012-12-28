@@ -30,17 +30,17 @@ int signal::goertzel(int frequency);
 Returns power of specified frequency (function likely to be broken).
 
 ```
-int signal::power()
+int signal::power();
 ```
 Returns total power, average power can be derived by simply dividing the result by 32.
 
 ```
-int signal::maxPower()
+int signal::maxPower();
 ```
 The maximum power detected by the microphone.
 
 ### Properties
 ```
-int signal.arr[]
+int signal.arr[];
 ```
 Contains the raw microphone output.

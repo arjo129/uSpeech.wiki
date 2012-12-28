@@ -1,3 +1,3 @@
-* Implement an "F" detection method
+* Implement an "F" detection method [done]
 * Create a simplified recognizer generator.
 

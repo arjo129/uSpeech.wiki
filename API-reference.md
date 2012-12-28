@@ -41,6 +41,6 @@ The maximum power detected by the microphone.
 
 ### Properties
 ```
-signal.arr[]
+int signal.arr[]
 ```
 Contains the raw microphone output.

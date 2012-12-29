@@ -44,3 +44,7 @@ The maximum power detected by the microphone.
 int signal.arr[];
 ```
 Contains the raw microphone output.
+```
+unsigned int signal.maxPower;
+```
+For debugging purposes.

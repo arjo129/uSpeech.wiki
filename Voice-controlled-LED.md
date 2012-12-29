@@ -1,5 +1,5 @@
 ## Introduction
-In this tutorial we are going to build a simple voice controlled energy that turns on and off when you say "on" and "osh" (yes it is osh not off). The tutorial assumes you know the arduino language.
+In this tutorial we are going to build a simple voice controlled energy that turns on and off when you say "on" and "off". The tutorial assumes you know the arduino language.
 ## The hardware
 This tutorial was done on an arduino UNO. Stick an LED into pin 13 and ground the negative lead. Any microphone with pre-amp plugged in should work just fine.
 ## The software
@@ -22,7 +22,7 @@ void loop(){
     voice.sample();
     char p = voice.getPhoneme();
     if(p!=' '){
-      if((p=='s'|p=='h')){
+      if(p=='f'){
           newline = true;
       }
       else{

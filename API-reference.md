@@ -15,7 +15,7 @@ This line calibrates the voice object so as to remove noise and interference fro
 ```
 char signal::getPhoneme();
 ```
-This returns the closest phoneme guess to the real phoneme, if it is too quiet the system will return `' '` and `'m'` if there was an error. [Read more](https://github.com/arjo129/uSpeech/wiki/Phoneme-codes)
+This returns the closest phoneme guess to the real phoneme, if it is too quiet the system will return `' '` and `'m'` if there was an error. [Read more...](https://github.com/arjo129/uSpeech/wiki/Phoneme-codes)
 
 ### General Utility methods
 

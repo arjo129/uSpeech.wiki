@@ -9,7 +9,7 @@ a,e,i,o,u    | Vowels. We know they are vowels, just not vowels they
 h,s          | The `/sh/` and `s` sounds. It can also be raised by 
              | `ch`, `j` and `z`
 --------------------------------------------------------------------
-v            | The `v` sound, occasionally triggered by 's' 
+v            | The `v` sound, occasionally triggered by 's' , 'z'
              | (may need to be fixed)
 --------------------------------------------------------------------
 f            | The `f` sound. 

@@ -11,7 +11,7 @@ This wiki will contain information about µSpeech 2.0. The wiki will replicate t
 
 ### Reference
 * [The signal class](https://github.com/arjo129/uSpeech/wiki/API-reference)
-* [Phoneme codes returned by `char signal::getPhoneme`](https://github.com/arjo129/uSpeech/wiki/Phoneme-codes)
+* [Phoneme codes returned by `char signal::getPhoneme()`](https://github.com/arjo129/uSpeech/wiki/Phoneme-codes)
 * How it works
 * Source code hacking
 * Things you can or cannot do

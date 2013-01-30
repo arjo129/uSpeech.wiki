@@ -12,7 +12,7 @@ you will see the following:
 #define SILENCE 92
 ```
 Change the value of SILENCE to your value. Now you are set to get your first voice recognition 
-project going. There is also a f1 and f2 value. Pick a value in between the two and replace the 37 with it
+project going. There is also a f1 and f2 value. Open the file in the library named ```phoneme.cpp``` Pick a value in between f1 and f2 and replace the 37 with it.
 
 ```
 #if F_DETECTION > 0
@@ -22,3 +22,5 @@ project going. There is also a f1 and f2 value. Pick a value in between the two 
         }
 #endif
 ```
+
+You are now ready to start your first project. Look over at the [LED on/off tutorial](https://github.com/arjo129/uSpeech/wiki/Voice-controlled-LED) and for your own project look at the [```getPhoneme()``` reference](https://github.com/arjo129/uSpeech/wiki/Phoneme-codes).

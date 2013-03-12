@@ -6,7 +6,7 @@ This wiki will contain information about µSpeech 2.0. The wiki will replicate t
 
 ### Tutorials
 * [LED On/Off tutorial](https://github.com/arjo129/uSpeech/wiki/Voice-controlled-LED)
-* Designing your vocabulary
+* [Designing your vocabulary](https://github.com/arjo129/uSpeech/wiki/Designing-your-vocabulary)
 * Using conditional vocabulary to narrow down the chance of errors
 
 ### Reference

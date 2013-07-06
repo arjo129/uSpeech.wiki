@@ -3,12 +3,12 @@ microphone amplitude varies by at least 10 values; Faster does not hurt.
 The library may need a little modification on your part:
 Go to phoneme.cpp
 
-In the function char signal::getPhoneme()
+In the function `char signal::getPhoneme()`
 
 You will see the main core of the recognizer. After the line:
-coeff /= 7;
+`coeff /= 7;`
 
-Add a Serial.println(coeff); (or whatever the equivalent for Serial.println in TinyOS is)
+Add a `Serial.println(coeff);` 
 
 Below this you will see the code which actually classifies the sounds as a letter. My advice is start with "s". The code currently looks like this (the numbers in the latest version are different):
 ````

@@ -1,6 +1,6 @@
 µSpeech can currently detect 2 phonemes with great accuracy and a number of others with lesser accuracy. µSpeech uses an innovative series of algorithms to do this. Don't expect HMMs, or mixture models or any other ML stuff as the arduino cannot handle them.
 
-# First algorithm 
+## First algorithm 
 `introduced in version 1.0`
 
 
@@ -10,9 +10,9 @@ complexity = abs(derivative of sound)/abs(Integral of sound)
 ````
 Letters like /v/ and /z/ are made by a combination of sound from our voice box and our mouths. These have mid ranged complexity values. These values require calibration on the users side for the algorithm to accurately work. Vowels have a very low complexity score.
 
-# The elusive "f" 
+## The elusive "f" 
 `introduced in version 2.0`
-One of the most elusive frictaves is 'f'. In order to deal with this, we have found a different algorithm. By using a simple low pass filter we can determine when a user says 'f'. This filter requires calibration to function properly.
+One of the most elusive fricatives is 'f'. In order to deal with this, we have found a different algorithm. By using a simple low pass filter we can determine when a user says 'f'. This filter requires calibration to function properly.
 
-# Vowels
+## Vowels
 `3.0 working-branch`

@@ -12,6 +12,9 @@ Letters like /v/ and /z/ are made by a combination of sound from our voice box a
 
 ## The elusive "f" 
 `introduced in version 2.0`
+
+
+
 One of the most elusive fricatives is 'f'. In order to deal with this, we have found a different algorithm. By using a simple low pass filter we can determine when a user says 'f'. This filter requires calibration to function properly.
 
 ## Vowels

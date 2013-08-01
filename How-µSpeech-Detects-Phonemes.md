@@ -6,7 +6,7 @@
 
 In our speech we use three basic types of phonemes: Vowels, Fricatives and 'Plosives. uSpeech is best at handling Fricatives. Fricatives include /s/, /sh/, /f/. There are two routes uspeech uses to identify these. First of vowels have very clear and low frequency wave forms. Thus, the 'complexity' of the waveform is far lesser. Sounds like /s/, /sh/, /ch/ have very complex waveforms which are almost like white noise. These are generally made by air moving quickly through our mouth and the voice box takes no part in them.  uSpeech ranks sounds in order of their complexity. 
 ````
-complexity = sum(abs(derivative of sound))/abs(Integral of sound) 
+complexity = abs(Integral of sound) / sum(abs(derivative of sound))
 ````
 Letters like /v/ and /z/ are made by a combination of sound from our voice box and our mouths. These have mid ranged complexity values. These values require calibration on the users side for the algorithm to accurately work. Vowels have a very low complexity score.
 

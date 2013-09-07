@@ -1,8 +1,9 @@
 Get a copy of µSpeech of the [home page](http://arjo129.github.com/uSpeech/). It is available as both a zip file and a Tarball. Installation occurs like any other library. You can read more about installation of libraries here: http://arduino.cc/en/Guide/Libraries.
 
-### Calibration
+### Calibration for v2.1
+----Work in progress ---
 Just like any other library µSpeech is meant to be installed in your arduino libraries folder under a 
-directory named uSpeech. Now comes the tricky part. Wire up a condenser mic with a pre-amp (see the [Hardware] section) and hook a microphone onto analog pin A0 and create a new sketch in the arduino IDE. Open the example ```installation>_speechAdvancedTraining```.
+directory named uSpeech. Now comes the tricky part. Wire up a condenser mic with a pre-amp (see the [Hardware] section) and hook a microphone onto analog pin A0 and create a new sketch in the arduino IDE. Open the example ```installation>Debug_uSpeech```.
 
 Upload the code to your arduino/AVR board then open the serial monitor. Follow the instructions. You will see a silence value. In my case it was 92. Open your arduino library directory find the source code of µSpeech. Open uspeech.h in a text editor. At the top 
 you will see the following:

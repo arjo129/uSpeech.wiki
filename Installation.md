@@ -1,7 +1,10 @@
 Get a copy of µSpeech of the [home page](http://arjo129.github.com/uSpeech/). It is available as both a zip file and a Tarball. Installation occurs like any other library. You can read more about installation of libraries here: http://arduino.cc/en/Guide/Libraries.
 
 In uSpeech.h:
+
+```
 #define F_CONSTANT 380
+```
 
 The 30 is my value. You should compile and upload the example debug_uspeech (found in the installation directory) and open the serial monitor (I should have put this stuff in the wiki). 
 First Enter "a" when you are shown the menu. Now you will see a stream of numbers. Generally when you say "ffff" (note: you have to be close to the microphone) the values will increase above a certain threshold. For me it was 380, it'll be different depending on your microphone hardware.
@@ -9,7 +12,9 @@ First Enter "a" when you are shown the menu. Now you will see a stream of number
 You will also have to set your microphone up so it only starts picking up values above a certain threshold. To do this close your serial monitor and reopen it. Enter the option "c" (send it to your arduino). Now you will see another set of values. When you talk these values will be above a certain threshold value, and when you are silent they should be below. 
 
 In the file uSpeech.h:
+```
 #define SILENCE 1500
+```
 My threshold is around 1500, you will have to change it to your threshold value.
 
 LED_test should work.

@@ -3,18 +3,19 @@ This document outlines the different phonemes returned by the recognizer when `c
 ```
 Phoneme      |   Literal       
 --------------------------------------------------------------------
-a,e,i,o,u    | Vowels. We know they are vowels, just not vowels they 
-             | are. (r,l,m,n are also detected as vowels)
+e            | The e sound.
 --------------------------------------------------------------------   
-h,s          | The `/sh/` and `s` sounds. It can also be raised by 
+h            | The `/sh/` sound. It can also be raised by 
              | `ch`, `j` and `z`
 --------------------------------------------------------------------
-v            | The `v` sound, occasionally triggered by 's' , 'z'
+v            | The `v` sound, occasionally triggered by  , 'z'
              | (may need to be fixed)
 --------------------------------------------------------------------
 f            | The `f` sound. 
 --------------------------------------------------------------------
-m            | Ignore 
+s            | The 's' sound.
+--------------------------------------------------------------------
+o            | 'a','o','i','r','l','m','n' and 'u' sounds. 
 --------------------------------------------------------------------
 ' '          | Too Quiet for anything
 --------------------------------------------------------------------

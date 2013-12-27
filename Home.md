@@ -1,4 +1,4 @@
-This wiki will contain information about µSpeech 2.0. The wiki will replicate the PDF documentation in the downloads.
+This wiki will contain information about µSpeech.
 ### Setup
 * [Installation](https://github.com/arjo129/uSpeech/wiki/Installation)
 * [Hardware](https://github.com/arjo129/uSpeech/wiki/Hardware)
@@ -13,5 +13,6 @@ This wiki will contain information about µSpeech 2.0. The wiki will replicate t
 * [The signal class](https://github.com/arjo129/uSpeech/wiki/API-reference)
 * [Phoneme codes returned by `char signal::getPhoneme()`](https://github.com/arjo129/uSpeech/wiki/Phoneme-codes)
 * [How it works](https://github.com/arjo129/uSpeech/wiki/How-%C2%B5Speech-Detects-Phonemes)
+* Doxygen [HTML](http://arjo129.github.io/uSpeech/docs/html/md__r_e_a_d_m_e.html)
 * Source code hacking
 * Things you can or cannot do

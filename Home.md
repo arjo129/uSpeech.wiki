@@ -7,7 +7,6 @@ This wiki will contain information about µSpeech.
 ### Tutorials
 * [LED On/Off tutorial](https://github.com/arjo129/uSpeech/wiki/Voice-controlled-LED)
 * [Designing your vocabulary](https://github.com/arjo129/uSpeech/wiki/Designing-your-vocabulary)
-* Using conditional vocabulary to narrow down the chance of errors
 
 ### Reference
 * [The signal class](https://github.com/arjo129/uSpeech/wiki/API-reference)

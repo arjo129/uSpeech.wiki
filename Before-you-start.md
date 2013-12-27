@@ -10,3 +10,4 @@ uSpeech debug tool--------
  Press 'd' if you wish to calibrate/check the coeff
 ```
 To start with we play around with the volume of our microphone. So one sends the character 'c' to uSpeech. You will see a stream of numbers. While you are silent these numbers will be less than a certain threshold. Once you start talking into your microphone the numbers will cross a certain threshold. It is for you to estimate what this threshold is and it varies from microphone to microphone.
+Work in Progress-----

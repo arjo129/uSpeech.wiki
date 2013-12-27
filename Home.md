@@ -3,7 +3,7 @@ This wiki will contain information about µSpeech.
 * [Installation](https://github.com/arjo129/uSpeech/wiki/Installation)
 * [Hardware](https://github.com/arjo129/uSpeech/wiki/Hardware)
 * [Porting](https://github.com/arjo129/uSpeech/wiki/Porting)
-
+* [Before you start](https://github.com/arjo129/uSpeech/wiki/Before-you-start)
 ### Tutorials
 * [LED On/Off tutorial](https://github.com/arjo129/uSpeech/wiki/Voice-controlled-LED)
 * [Designing your vocabulary](https://github.com/arjo129/uSpeech/wiki/Designing-your-vocabulary)

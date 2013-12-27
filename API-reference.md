@@ -25,11 +25,6 @@ int signal::snr(int power);
 Returns the signal to noise ratio of a filter.
 
 ```
-int signal::goertzel(int frequency);
-```
-Returns power of specified frequency (function likely to be broken).
-
-```
 int signal::power();
 ```
 Returns total power, average power can be derived by simply dividing the result by 32.

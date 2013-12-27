@@ -27,7 +27,6 @@ void setup(){
   pinMode(led, OUTPUT); 
 }
 void loop(){
-    voice.sample();
     char p = voice.getPhoneme();
     if(p!=' '){
       if(p=='f'){

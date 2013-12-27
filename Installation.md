@@ -1,3 +1,6 @@
+### µSpeech 4.0 and newer ###
+Installation occurs like any other Arduino library. The Arduino website has got a great [guide](http://arduino.cc/en/Guide/Libraries).
+### µSpeech 3.0 and older ###
 Get a copy of µSpeech of the [home page](http://arjo129.github.com/uSpeech/). It is available as both a zip file and a Tarball. Installation occurs like any other library. You can read more about installation of libraries here: http://arduino.cc/en/Guide/Libraries. For advanced users use the µSpeech 4.0 library. More information is available [here](https://arjo129.wordpress.com/2013/11/17/%C2%B5speech-4-0-coming-soon-with-codebender-cc-support/)
 
 In uSpeech.h:

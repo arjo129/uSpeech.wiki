@@ -1,10 +1,32 @@
-All arduino compatible boards work out of the box. The core requirements for processors is that there is more than 300 bytes of ram. If you do not have an arduino compatible board there needs to be a lib-c and you need to replicate the analogRead function somewhere. 
+All Arduino compatible boards work out of the box. The core requirements for processors is that there is more than 300 bytes of ram. If you do not have an Arduino compatible board there needs to be a lib-c and you need to replicate the analogRead function somewhere. 
 ### Porting to a new board
-Ensure you have a port of lib-c to the platform. The lib-c should contain a working `math.h` implementation. Create a file called `Arduino.h` add the following:
-
+Ensure you have a port of lib-c to the platform. The lib-c should contain a working `math.h` implementation. The functions which depend on the Arduino platform are:
 ```
-int analogRead(){
- //Implement your own AnalogRead here
+void signal::calibrate(){
+    #ifdef ARDUINO_ENVIRONMENT > 0
+        calib = (analogRead(pin)+analogRead(pin)+analogRead(pin)+analogRead(pin))/4; //acquire background noise
+    #endif
 }
-``` 
-Note: The library expects a range between 0-1024. If the range of your ADC exceeds this it is likely to cause problems.
+```
+and 
+```
+void signal::sample(){
+        int i = 0;
+        while ( i < 32){
+        #if ARDUINO_ENVIRONMENT > 0
+                arr[i] = analogRead(pin)-calib;
+        #endif
+                i++;
+        }
+        
+}
+```
+To disable dependency on Arduino library start by removing the following line in ```uSpeech.h```.
+```
+#define ARDUINO_ENVIRONMENT 1
+```
+There are several ways of porting: 
+1. Port analogRead() functionality
+2. Re-implement aforementioned methods
+3. Inherit the µSpeech class
+The recommended method is #1 or #3.

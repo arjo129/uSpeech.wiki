@@ -2,7 +2,7 @@ To get started hacking on this project you should make all changes to the 4.x-wo
 
 The following files are for the following purposes:
 * keywords.txt - Arduino  IDE syntax highlighting.
-* phoneme.cpp - the Actual algorithm. Poke around here to understand whats going on, but don;t make changes unless you know what you are doing.
+* phoneme.cpp - the Actual algorithm. Poke around here to understand whats going on, but don't make changes unless you know what you are doing.
 * signal.cpp - the utility functions of the ```signal``` class.
 * uspeech.h - the header file.
 * vocab.cpp - the functions for the ```syllable``` class.

@@ -27,6 +27,6 @@ To disable dependency on Arduino library start by removing the following line in
 ```
 There are several ways of porting: 
 1. Port analogRead() functionality
-2. Re-implement aforementioned methods
-3. Inherit the µSpeech class
+1. Re-implement aforementioned methods
+1. Inherit the µSpeech class
 The recommended method is #1 or #3.

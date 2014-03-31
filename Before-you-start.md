@@ -1,5 +1,8 @@
 #Introduction
 uSpeech is not for the feint-hearted. It is a limited voice recognition software for the AVR and a fair deal of patience will be required for your first project.
+For version 4.0.0 - 4.1.1 video instructions exist here:
+[Calibration Playlist](http://youtube.com/watch?v=BctWywYY&list=PL3w3hv5y0WEIFP5y)
+
 #Calibrating
 In the ```void setup()``` function you will notice a lot of code related to calibration. A full tutorial video is available [here](http://www.youtube.com/watch?v=BctPULWywYY). In case video cuts off, or you are behind some firewall here is whats going on: Firstly, µSpeech needs to be calibrated for every microphone and pre-amp. In its most basic form, this involves the volume of the microphone. Using the  ```debug_uspeech``` sketch in the ```examples>installation``` submenu we upload it to the Arduino. Open up serial monitor, and you will see something like:
 ```

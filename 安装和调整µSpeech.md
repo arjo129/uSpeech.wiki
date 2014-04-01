@@ -1,4 +1,4 @@
-uSpeech 是个语音识别软件为８bit微控制器来做的。
+uSpeech 是个语音识别软件为８bit微控制器来做的。ｕｓｐｅｅｃｈ　不是完美。uSpeech是很难用的。
 # 安装
 安装 µSpeech 是很简单。 从这个网站下载 µSpeech 4.1.1. 让后从 Arduino IDE 内选址你刚刚下载的文件或把下载的文件取消归档在你的arduino／libraries夹内。
 

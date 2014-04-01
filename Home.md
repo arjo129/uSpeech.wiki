@@ -1,9 +1,9 @@
 This wiki will contain information about µSpeech.
 ### Setup
-* [Installation](https://github.com/arjo129/uSpeech/wiki/Installation)[(安装)](https://github.com/arjo129/uSpeech/wiki/%E5%AE%89%E8%A3%85%E5%92%8C%E8%B0%83%E6%95%B4%C2%B5Speech)
-* [Hardware](https://github.com/arjo129/uSpeech/wiki/Hardware)[(硬件)](https://github.com/arjo129/uSpeech/wiki/%E7%A1%AC%E4%BB%B6)
+* [Installation](https://github.com/arjo129/uSpeech/wiki/Installation)([安装](https://github.com/arjo129/uSpeech/wiki/%E5%AE%89%E8%A3%85%E5%92%8C%E8%B0%83%E6%95%B4%C2%B5Speech))
+* [Hardware](https://github.com/arjo129/uSpeech/wiki/Hardware)([硬件](https://github.com/arjo129/uSpeech/wiki/%E7%A1%AC%E4%BB%B6))
 * [Porting](https://github.com/arjo129/uSpeech/wiki/Porting)
-* [Before you start](https://github.com/arjo129/uSpeech/wiki/Before-you-start)[(调整uSpeech)](https://github.com/arjo129/uSpeech/wiki/%E5%AE%89%E8%A3%85%E5%92%8C%E8%B0%83%E6%95%B4%C2%B5Speech)
+* [Before you start](https://github.com/arjo129/uSpeech/wiki/Before-you-start)([调整uSpeech](https://github.com/arjo129/uSpeech/wiki/%E5%AE%89%E8%A3%85%E5%92%8C%E8%B0%83%E6%95%B4%C2%B5Speech))
 
 
 ### Tutorials

@@ -14,7 +14,7 @@ Yes. Look at the wiki page porting.
 
 ### Can µSpeech be used on raspberry pi or [other 32 bit board other than one base on arm cortex-m]?
 
-Yes. But there are better speech recognizers out there.
+Yes. But there are better speech recognizers out there. i'll be making one for the STM32F at some point for fun.
 
 ### It does not work.
 

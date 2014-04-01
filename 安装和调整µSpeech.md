@@ -82,4 +82,12 @@ void setup(){
 }
 ````
 ## ```debug_uspeech```
-这是一个小程序你可以用来检查好多东西。这个程序的源代码是在```installation/examples```夹内。
+这是一个小程序你可以用来检查好多东西。这个程序的源代码是在```installation/examples```夹内。你开始用ｕＳｐｅｅｃｈ的时候都要用```debug_uspeech```来调整ｕＳｐｅｅｃｈ。　你用```debug_uspeech```的时候要从　Arduino IDE　内编译和上转到你的微控制器上，让后要开Arduino IDE的串行控制台。串行控制台上你会看到这些选项：
+````
+uSpeech debug tool--------
+ Press 'a' if you wish to calibrate/check the f algorithm
+ Press 'b' if you wish to calibrate/check the getPhoneme
+ Press 'c' if you wish to calibrate/check the volume of your microphone
+ Press 'd' if you wish to calibrate/check the coeff
+````
+用你的键盘来选你要用的东西。

@@ -13,7 +13,7 @@
 　　　　　int minVolume; 
 `````
 
-如果声音比``int minVolume;`` uSpeech会返回'　'。　这是因为声音太少了，所以uSpeech不会处理其他东西。你可以用　```debug_uspeech```　来查你的麦克风的音量。你会看到如果你不说什么，　```debug_uspeech```　会发出比较小的号码。如果在你麦克风前面说东西，你会看到　```debug_uspeech```　发出的号码都是比较大的。　```int minVolume;```　应该在那些大的号码和小的号码中间。例如说我没说什么东西　```debug_uspeech```　会发出５００－９００和我在麦克风面前说东西的时候　```debug_uspeech``　`会发出１５００－２０００，　我就应该在我Arduino Sketch的前面写这些东西：
+如果声音比``int minVolume;`` uSpeech会返回'　'。　这是因为声音太小了，所以uSpeech不会处理其他东西。你可以用　```debug_uspeech```　来查你的麦克风的音量。你会看到如果你不说什么，　```debug_uspeech```　会发出比较小的号码。如果在你麦克风前面说东西，你会看到　```debug_uspeech```　发出的号码都是比较大的。　```int minVolume;```　应该在那些大的号码和小的号码中间。例如说我没说什么东西　```debug_uspeech```　会发出５００－９００和我在麦克风面前说东西的时候　```debug_uspeech``　`会发出１５００－２０００，　我就应该在我Arduino Sketch的前面写这些东西：
 
 `````
 #include <uspeech.h>
@@ -30,7 +30,7 @@ void setup(){
  	int vconstant;  /*!< This is the threshold for /z/ /v/ /w/, configure it yourself */
 	int shconstant; /*!< This is the threshold for /sh/ /ch/, above this everything else is regarded as /s/ */
 ````
-如果声音的力量是比——大，　uSpeech会算一个东西交"coeff"。"coeff"会代表你说的音素。如果你说／ｅ／，"coeff"　会比　```int econstant;```　小，如果有别的因素“coeff”会比　```int econstant;```　大。你可以用```debug_uspeech```来检查“coeff”。例如我说／ｅ／的时候“coeff”是１－２和我说其他东西的时候“coeff”是２－３，```int econstant;```　应该是２。所以应该在```void setup()```加这些东西：
+如果声音的力量是比——大，　uSpeech会算一个东西交"coeff"。"coeff"会代表你说的音素。如果你说／ｅ／，"coeff"　会比　```int econstant;```　小，如果有别的音素“coeff”会比　```int econstant;```　大。你可以用```debug_uspeech```来检查“coeff”。例如我说／ｅ／的时候“coeff”是１－２和我说其他东西的时候“coeff”是２－３，```int econstant;```　应该是２。所以应该在```void setup()```加这些东西：
 ````
 #include <uspeech.h>
 signal voice(A0)//如果你是用其他的analog_in针脚,那就把A0改变整你自己的analog_in针脚。

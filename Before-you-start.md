@@ -1,5 +1,5 @@
 #Introduction
-uSpeech is not for the feint-hearted. It is a limited voice recognition software for the AVR and a fair deal of patience will be required for your first project.
+uSpeech is not for the faint-hearted. It is a limited voice recognition software for the AVR and a fair deal of patience will be required for your first project.
 For version 4.0.0 - 4.1.1 video instructions exist here:
 [Calibration Playlist](https://www.youtube.com/watch?v=BctPULWywYY&list=PL3w3hv5y0WElFP5O4oShEj51Ur0D6h_D4)
 
